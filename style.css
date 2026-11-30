@@ -22,7 +22,7 @@ body {
   border-radius: 12px;
   padding: 24px;
   width: 100%;
-  max-width: 420px;
+  max-width: 440px;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
 }
 
@@ -69,7 +69,6 @@ input:focus {
   border-color: #8238ff;
 }
 
-/* Estilo para o aviso posicionado exatamente no local indicado pelo risco azul */
 .outside-footer-hint {
   font-size: 0.75rem;
   color: #9d5cff;
@@ -78,7 +77,7 @@ input:focus {
   font-weight: 500;
   letter-spacing: 0.3px;
   width: 100%;
-  max-width: 420px;
+  max-width: 440px;
 }
 
 .hint-text {
@@ -122,6 +121,7 @@ button:hover {
   padding-top: 16px;
   text-align: center;
   margin-top: 10px;
+  margin-bottom: 16px;
 }
 
 .result-box h2 {
@@ -170,6 +170,68 @@ button:hover {
   border-radius: 6px;
   max-height: 100px;
   overflow-y: auto;
+}
+
+/* Seção dos Jogos Compatíveis em Tempo Real */
+.compatible-box {
+  border-top: 1px solid #2a2245;
+  padding-top: 16px;
+  margin-top: 12px;
+}
+
+.compatible-box h3 {
+  font-size: 0.95rem;
+  color: #4ade80;
+  margin-bottom: 10px;
+}
+
+.compatible-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: 220px;
+  overflow-y: auto;
+  padding-right: 4px;
+}
+
+.mini-game-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: #0b0914;
+  border: 1px solid #2a2245;
+  border-radius: 6px;
+  padding: 6px 8px;
+  cursor: pointer;
+  transition: border-color 0.2s;
+}
+
+.mini-game-card:hover {
+  border-color: #8238ff;
+}
+
+.mini-game-card img {
+  width: 48px;
+  height: 36px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+
+.mini-game-info {
+  display: flex;
+  flex-direction: column;
+  text-align: left;
+}
+
+.mini-game-title {
+  font-size: 0.82rem;
+  font-weight: 600;
+  color: #f1f0f7;
+}
+
+.mini-game-reqs {
+  font-size: 0.7rem;
+  color: #8b85a1;
 }
 
 .hidden {
