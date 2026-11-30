@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Meu PC Roda?</title>
-  <link rel="stylesheet" href="style.css?v=9">
+  <link rel="stylesheet" href="style.css?v=10">
 </head>
 <body>
 
@@ -17,7 +17,6 @@
         <input type="number" id="ram" placeholder="Ex: 8" min="1">
       </div>
       
-      <!-- Caixa de VRAM limpa, sem o rodapé interno -->
       <div class="input-group">
         <label for="vram">VRAM (MB)</label>
         <input type="number" id="vram" placeholder="Ex: 512, 1024, 2048..." min="0" step="any">
@@ -51,8 +50,9 @@
       </datalist>
     </div>
 
+    <!-- Busca de Jogo Específico -->
     <div class="input-group">
-      <label for="game-search">Nome do Jogo</label>
+      <label for="game-search">Pesquisar Jogo Específico</label>
       <div class="search-group">
         <input type="text" id="game-search" placeholder="Ex: GTA V, Cyberpunk, CS:GO...">
         <button id="btn-search">Buscar</button>
@@ -60,6 +60,7 @@
       <span id="error-message" class="error-text hidden">Por favor, digite um nome válido.</span>
     </div>
 
+    <!-- Resultado da Busca Específica -->
     <div id="result-container" class="result-box hidden">
       <h2 id="game-title"></h2>
       <div id="status-badge" class="badge"></div>
@@ -69,13 +70,20 @@
         <p id="game-requirements"></p>
       </div>
     </div>
+
+    <!-- Lista Automática de Jogos que Rodam em Tempo Real -->
+    <div id="compatible-section" class="compatible-box hidden">
+      <h3>🎮 Jogos que rodam no seu PC:</h3>
+      <p id="loading-games" class="hint-text">Analisando catálogo...</p>
+      <div id="compatible-list" class="compatible-grid"></div>
+    </div>
   </div>
 
-  <!-- Aviso posicionado exatamente na área onde rabiscou de azul, logo abaixo da caixa principal -->
+  <!-- Aviso posicionado fora da caixa principal -->
   <div class="outside-footer-hint">
     1 GB = 1024 MB | 2 GB = 2048 MB
   </div>
 
-  <script src="script.js?v=9"></script>
+  <script src="script.js?v=10"></script>
 </body>
 </html>
